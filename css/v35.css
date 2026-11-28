@@ -1,0 +1,143 @@
+/* v35 — 점검(v34 약점·타이포) 반영. 글자 크기·줄바꿈·표시 정리 전용. 사실·숫자 변경 없음.
+   CSS 23px = 화면 20.1px(발표 보기 0.874배). 인라인 style 은 !important 로 덮는다. */
+
+/* ── 공통: 꼬리말·스톡 표기 ── */
+.ag-slide .v25-stock-credit { font-size: 20px !important; font-weight: 600; opacity: 1 !important; }
+
+/* ── 01 표지 ── */
+#slide-01 .ag-page { font-size: 20px !important; }
+#slide-01 .cover-caption { font-size: 20px !important; line-height: 1.3 !important; }
+
+/* ── 계획/실적 꼬리표 (기존 숫자에 붙이는 표시) ── */
+.v35-kind {
+  display: inline-block; vertical-align: middle; margin-left: 10px; padding: 2px 10px;
+  border-radius: 6px; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: 0;
+  white-space: nowrap;
+}
+.v35-actual { background: #2c5a00; color: #fff; }
+.v35-plan   { background: #fff; color: #8a4f1c; border: 2px dashed #a9682c; }
+.v35-self   { background: #fff; color: #44503f; border: 2px solid #8b9786; }
+
+/* ── 02 성과 요약 ── */
+#slide-02.v29-page .metrics article > small { font-size: 23px !important; line-height: 1.3 !important; text-wrap: balance; }
+#slide-02 .metrics article > p { font-size: 23px !important; }
+#slide-02 .cards .card p { font-size: 23px !important; }
+#slide-02 .cards .card h3.v27-key { font-size: 27px !important; }
+#slide-02 .callout { font-size: 23px !important; }
+
+/* ── 03 고객 문제 ── */
+#slide-03 h3.v27-key { font-size: 27px !important; }
+#slide-03 .steps p { font-size: 24px !important; }
+
+/* ── 04 제품 ── */
+#slide-04 .v28-hero-points span { font-size: 23px !important; line-height: 1.3; }
+#slide-04 .product-cutout-caption { font-size: 22px !important; line-height: 1.35 !important; }
+
+/* ── 05 제품 구성 ── */
+#slide-05 .p34-products figcaption { font-size: 20px !important; line-height: 1.3 !important; }
+#slide-05 .p34-drawing > p { font-size: 20px !important; }
+
+/* ── 06 전체 구조 ── */
+#slide-06 .eyebrow .ey-n, #slide-06 .eyebrow > span:nth-of-type(2), #slide-06 .eyebrow .ey-s { font-size: 24px !important; }
+#slide-06 .p20-card b.v27-key { font-size: 27px !important; }
+#slide-06 .p20-card p { font-size: 23px !important; }
+#slide-06.v28-page .p20-loop { height: 326px; }
+#slide-06.v28-page .p20-rows { height: 306px; }
+#slide-06.v28-page .p20-return { height: 298px; }
+#slide-06.v28-page .p20-loop-label { top: 135px; }
+#slide-06 .p20-line strong { font-size: 22px !important; }
+#slide-06 .p20-card { padding-top: 4px !important; padding-bottom: 4px !important; }
+#slide-06 .p20-line { line-height: 1.15 !important; }
+#slide-06 .p20-card p { line-height: 1.15 !important; margin-top: 0 !important; }
+#slide-06.v28-page .p35-evidence img,
+#slide-06.v28-page .v24-photo-frame,
+#slide-06.v28-page .v24-photo-frame img { height: 216px; }
+#slide-06.v29-page .p35-mock img { width: calc(216px * 16 / 9); height: 216px; }
+#slide-06.v29-page .v24-photo-frame { width: calc(216px * 4 / 3); }
+#slide-06 .p35-evidence .v24-photo-frame figcaption { font-size: 20px !important; line-height: 1.25 !important; white-space: normal; text-wrap: balance; }
+/* 목업 표기: 실물 사진 띠와 같은 크기·형식의 검은 띠로 이미지에 붙여 표시 */
+#slide-06 .p35-evidence .p35-mock figcaption {
+  width: calc(216px * 16 / 9); max-width: 100%; box-sizing: border-box; align-self: center;
+  margin: 0; background: rgba(0,0,0,.62); color: #fff !important; font-size: 22px !important;
+  font-weight: 700; line-height: 1.3; padding: 8px 16px; text-align: left !important;
+}
+
+/* ── 07 기술 검증 ── */
+#slide-07 table.tbl > caption { font-size: 23px !important; }
+
+/* ── 08 웹 공개 ── */
+#slide-08 .card > div:first-child > span:nth-of-type(2) { font-size: 23px !important; }
+#slide-08 .card .hl.v27-key { font-size: 27px !important; }
+#slide-08 .card p { font-size: 23px !important; }
+#slide-08 .card span[style*="font-size:17px"] { font-size: 20px !important; }
+
+/* ── 09 사업비 ── */
+#slide-09 .stat .layer p { font-size: 23px !important; white-space: nowrap; }
+#slide-09 .stat .layer p .v27-inline-key { font-size: 23px !important; font-weight: 700; }
+#slide-09 .stat .layer > b { font-size: 23px !important; white-space: nowrap; }
+#slide-09 table.tbl > caption { font-size: 23px !important; }
+
+/* ── 10 경영성과 ── */
+#slide-10 .ag-body .v23-bar-label strong small { font-size: 23px !important; }
+#slide-10 .v23-bar-label strong { padding-right: 14px; }
+#slide-10 .v23-target { font-size: 23px !important; }
+#slide-10 .v24-revenue-scope, #slide-10 .v24-patent-period { font-size: 23px !important; }
+#slide-10 table.tbl > caption { font-size: 23px !important; }
+#slide-10 .v23-achievement { font-size: 25px !important; }
+#slide-10 .v23-source { font-size: 20px !important; }
+
+/* ── 11 추진 일정 ── */
+#slide-11.v28-page .ag-body > p, #slide-11.v28-page .ag-body > p b { font-size: 23px !important; }
+
+/* ── 12 대외 시연: 끝줄 한 단어 방지 ── */
+.v35-nb { white-space: nowrap; }
+
+/* ── 13 (12-2) 강의 ── */
+#slide-12-2 .v31-lecture-photos figcaption { font-size: 22px; }
+
+/* ── 14(쪽) 지식재산권 ── */
+#slide-13 .ip-table, #slide-13 .ip-table th, #slide-13 .ip-table td { font-size: 23px !important; line-height: 1.25 !important; }
+#slide-13 .ip-table td, #slide-13 .ip-table th { padding-top: 6px !important; padding-bottom: 6px !important; }
+#slide-13 .ip-table col:nth-child(1) { width: 17% !important; }
+#slide-13 .ip-table col:nth-child(2) { width: 17% !important; }
+#slide-13 .ip-table col:nth-child(3) { width: 12% !important; }
+#slide-13 .ip-table col:nth-child(4) { width: 46% !important; }
+#slide-13 .ip-table col:nth-child(5) { width: 8% !important; }
+#slide-13 .ip-table td:nth-child(1), #slide-13 .ip-table td:nth-child(2), #slide-13 .ip-table td:nth-child(3) { white-space: nowrap; }
+#slide-13 .ip-table td, #slide-13 .ip-table th { padding-top: 3px !important; padding-bottom: 3px !important; }
+#slide-13 .ip-owner { font-size: 21px !important; }
+#slide-13 .v23-ip-topline, #slide-13 .v23-ip-topline b { font-size: 23px !important; }
+#slide-13 .ip-source { font-size: 20px !important; }
+
+/* ── 15(쪽) 공정 예시 ── */
+#slide-14 .process-box > b { font-size: 27px !important; }
+#slide-14 .process-tag { font-size: 20px !important; line-height: 1.25 !important; letter-spacing: 0 !important; }
+#slide-14 .process-tags { grid-template-columns: repeat(2, minmax(0,1fr)); }
+#slide-14 .process-tag.tag-robot { grid-column: 1 / -1; white-space: nowrap; }
+#slide-14 .process-legend { font-size: 20px !important; }
+#slide-14 .process-mock figcaption {
+  font-size: 22px !important; font-weight: 700; line-height: 1.3;
+}
+
+/* ── 16(쪽) 졸업 후 사업화 ── */
+#slide-15 .commercialization-agreement p { font-size: 25px !important; line-height: 1.4 !important; }
+#slide-15 .commercialization-agreement b { font-size: inherit !important; }
+#slide-15 .commercialization-photo figcaption { font-size: 22px !important; }
+#slide-15.v28-page .ag-body > p, #slide-15.v28-page .ag-body > p b { font-size: 23px !important; }
+#slide-15 table.tbl, #slide-15 table.tbl th, #slide-15 table.tbl td { font-size: 23px !important; }
+#slide-15 table.tbl th, #slide-15 table.tbl td { padding-top: 3px !important; padding-bottom: 3px !important; }
+#slide-15 table.tbl th[scope="row"] { line-height: 1.15 !important; }
+#slide-15 .v24-local-plan { font-size: 23px !important; display: block; }
+#slide-15 .v23-year-targets p { font-size: 23px !important; }
+/* '미정' 행: 막대를 점선 윤곽으로 바꿔 확정 일정으로 오인되지 않게 한다 */
+#slide-15 table.tbl tbody tr:nth-child(6) td > div[style*="#a9682c"] {
+  background: repeating-linear-gradient(90deg, #d9b793 0 6px, transparent 6px 12px) !important;
+}
+
+/* ── 17(쪽) 맺음 ── */
+#slide-16 .v23-closing-ip { font-size: 23px !important; }
+#slide-16 .ag-body p[style*="font-size:19px"] { font-size: 23px !important; }
+#slide-16 .ag-body p[style*="font-size:19px"] b { font-size: 23px; }
+
+/* 16(쪽): 표 글자를 키운 만큼 사진 높이를 줄여 하단 카드와 꼬리말 겹침 방지(가로 폭 불변, 세로만 잘라 표시) */
+#slide-15 .commercialization-photo img { aspect-ratio: 25 / 9.5 !important; }
