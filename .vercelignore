@@ -1,0 +1,10 @@
+# Allowlist only runtime static files and Vercel config (BL-104)
+/*
+!index.html
+!vercel.json
+!assets/
+!css/
+!js/
+
+# Exclude non-runtime metadata inside allowed asset directories
+assets/stock/v26/manifest.json
