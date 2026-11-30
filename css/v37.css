@@ -1,0 +1,119 @@
+/* v37 — 12-3 제1회 AX 전문가 포럼: 대표 사진 1장 + 보조 사진 3장 */
+#slide-12-3 .dot-decor {
+  right: 0;
+  width: 128px;
+  background-size: 168px;
+  background-position: left center;
+}
+
+#slide-12-3 .v37-forum-body {
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+.v37-forum-photos {
+  align-self: center;
+  display: grid;
+  grid-template-columns: 866px 379px 285px;
+  grid-template-rows: auto auto;
+  grid-template-areas:
+    "hero agents agents"
+    "hero process audience";
+  gap: 16px;
+  align-items: start;
+}
+
+.v37-forum-photos figure {
+  margin: 0;
+  width: 100%;
+}
+
+.v37-forum-hero { grid-area: hero; margin-right: 8px !important; width: calc(100% - 8px) !important; }
+.v37-forum-agents { grid-area: agents; }
+.v37-forum-process { grid-area: process; }
+.v37-forum-audience { grid-area: audience; }
+
+.v37-forum-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.v37-forum-process img,
+.v37-forum-audience img {
+  height: 213px;
+  object-fit: cover;
+}
+
+.v37-forum-photos figcaption {
+  padding-top: 4px;
+  color: var(--ink-3);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+#slide-12-3 .v37-forum-note {
+  align-self: center;
+  width: 1562px;
+  margin: 0;
+  font-size: 20px;
+}
+
+#slide-12-3 .v37-forum-note .v27-inline-key { font-size: 20px; }
+
+@media screen and (max-width: 839px) {
+  .reading #slide-12-3 {
+    padding: 32px 24px 72px !important;
+  }
+
+  .reading #slide-12-3 :is(.eyebrow, .v28-chapter, .v28-core) {
+    white-space: normal;
+  }
+
+  .reading #slide-12-3 .v28-chapter {
+    font-size: 32px !important;
+  }
+
+  .reading #slide-12-3 .v28-core {
+    font-size: 26px !important;
+  }
+
+  .reading #slide-12-3 .ag-foot {
+    left: 24px;
+    right: 24px;
+  }
+
+  .reading .v37-forum-photos {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas:
+      "hero hero"
+      "agents agents"
+      "process audience";
+    gap: 12px;
+    width: 100%;
+  }
+
+  .reading .v37-forum-hero { margin-right: 0 !important; width: 100% !important; }
+
+  .reading :is(.v37-forum-process, .v37-forum-audience) img {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .reading .v37-forum-photos figcaption {
+    font-size: 16px;
+    white-space: normal;
+  }
+
+  .reading #slide-12-3 .v37-forum-note {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .reading #slide-12-3 .v37-forum-note .v27-inline-key {
+    font-size: 16px;
+  }
+}
