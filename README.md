@@ -1,6 +1,6 @@
 # solucionemos-success-eval-slide
 
-솔루시오네모스 충북청창사 16기 성공평가 정적 HTML 발표자료 / Static HTML presentation deck (17 slides) for the Solucionemos Chungbuk Youth Startup Academy 16th evaluation.
+솔루시오네모스 충북청창사 16기 성공평가 정적 HTML 발표자료 / Static HTML presentation deck (18 slides) for the Solucionemos Chungbuk Youth Startup Academy 16th evaluation.
 
 ## What / 개요
 - **Purpose**: Self-contained browser slide deck with chapter navigation, search, table of contents, and presenter notes (`noindex,nofollow`).
@@ -23,5 +23,5 @@ Shortcuts: `T` (table of contents), `Ctrl/Cmd+K` (search), `S` (speaker notes).
 - **Target**: Vercel Git-source static deployment from `main` (root static files).
 
 ## Status / 상태
-- **Status**: Active presentation deck (`v36`).
+- **Status**: Active presentation deck (`v37`).
 - **Notes**: Public repository; never commit private credentials or internal-only data.
